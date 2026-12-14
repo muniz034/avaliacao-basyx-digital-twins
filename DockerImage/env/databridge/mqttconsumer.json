@@ -1,0 +1,8 @@
+[
+    {
+        "uniqueId": "ESP32_MQTT",
+        "serverUrl": "mosquitto",
+        "serverPort": 1883,
+        "topic": "esp32/telemetria"
+    }
+]

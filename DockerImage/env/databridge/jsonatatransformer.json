@@ -1,0 +1,56 @@
+[
+    {
+        "uniqueId": "TempTransformer",
+        "queryPath": "Temp.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "HumTransformer",
+        "queryPath": "Hum.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "RssiTransformer",
+        "queryPath": "Rssi.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "UptimeTransformer",
+        "queryPath": "Uptime.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "FreeHeapTransformer",
+        "queryPath": "FreeHeap.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "LedCmdTransformer",
+        "queryPath": "LedCmd.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "LedCmdTransformer2",
+        "queryPath": "LedCmd2.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "LedCmdTransformer3",
+        "queryPath": "LedCmd3.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    },
+    {
+        "uniqueId": "RPMTransformer",
+        "queryPath": "RPMTransformer.jsonata",
+        "inputType": "JsonString",
+        "outputType": "JsonString"
+    }
+]

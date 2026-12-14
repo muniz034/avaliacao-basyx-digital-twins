@@ -1,0 +1,54 @@
+[
+    {
+        "datasource": "ESP32_MQTT",
+        "transformers": [
+            "TempTransformer",
+            "HumTransformer",
+            "RssiTransformer",
+            "UptimeTransformer",
+            "FreeHeapTransformer"
+        ],
+        "datasinks": [
+            "TempAAS",
+            "HumAAS",
+            "RssiAAS",
+            "UptimeAAS",
+            "FreeHeapAAS"
+        ],
+        "datasinkMappingConfiguration": {
+            "TempAAS": ["TempTransformer"],
+            "HumAAS": ["HumTransformer"],
+            "RssiAAS": ["RssiTransformer"],
+            "UptimeAAS": ["UptimeTransformer"],
+            "FreeHeapAAS": ["FreeHeapTransformer"]
+        },
+        "trigger": "event"
+    },
+    {
+        "datasource": "AasPollingLED1",
+        "transformers": ["LedCmdTransformer"],
+        "datasinks": ["MqttSinkCmd1"],
+        "trigger": "timer",
+        "triggerData": {
+            "timerName": "timer1"
+        }
+    },
+    {
+        "datasource": "AasPollingLED2",
+        "transformers": ["LedCmdTransformer2"],
+        "datasinks": ["MqttSinkCmd2"],
+        "trigger": "timer",
+        "triggerData": {
+            "timerName": "timer1"
+        }
+    },
+    {
+        "datasource": "AasPollingLED3",
+        "transformers": ["LedCmdTransformer3"],
+        "datasinks": ["MqttSinkCmd3"],
+        "trigger": "timer",
+        "triggerData": {
+            "timerName": "timer1"
+        }
+    }
+]

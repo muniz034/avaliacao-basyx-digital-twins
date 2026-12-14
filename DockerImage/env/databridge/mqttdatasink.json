@@ -1,0 +1,29 @@
+[
+  {
+    "uniqueId": "MqttSinkCmd1",
+    "serverUrl": "mosquitto",
+    "serverPort": 1883,
+    "topic": "sensor/led/cmd",
+    "clientId": "DataBridgeSink1",
+    "userName": "",
+    "password": ""
+  },
+  {
+    "uniqueId": "MqttSinkCmd2",
+    "serverUrl": "mosquitto",
+    "serverPort": 1883,
+    "topic": "sensor/led/cmd",
+    "clientId": "DataBridgeSink2",
+    "userName": "",
+    "password": ""
+  },
+  {
+    "uniqueId": "MqttSinkCmd3",
+    "serverUrl": "mosquitto",
+    "serverPort": 1883,
+    "topic": "sensor/led/cmd",
+    "clientId": "DataBridgeSink3",
+    "userName": "",
+    "password": ""
+  }
+]

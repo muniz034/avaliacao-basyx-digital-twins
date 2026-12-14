@@ -1,0 +1,3 @@
+{
+  "LedRed3": value = "true" ? true : false
+}

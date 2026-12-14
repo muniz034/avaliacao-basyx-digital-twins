@@ -1,0 +1,26 @@
+[
+  {
+    "uniqueId": "AasPollingLED1",
+    "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+    "idShortPath": "LedRed1",
+    "api": "DotAAS-V3"
+  },
+  {
+    "uniqueId": "AasPollingLED2",
+    "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+    "idShortPath": "LedRed2",
+    "api": "DotAAS-V3"
+  },
+  {
+    "uniqueId": "AasPollingLED3",
+    "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+    "idShortPath": "LedRed3",
+    "api": "DotAAS-V3"
+  },
+  {
+    "uniqueId": "AasPollingRPM",
+    "submodelEndpoint": "//http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+    "idShortPath": "RPM",
+    "api": "DotAAS-V3"
+  }
+]

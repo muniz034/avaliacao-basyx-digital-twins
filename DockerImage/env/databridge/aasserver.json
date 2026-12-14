@@ -1,0 +1,47 @@
+[
+    {
+        "uniqueId": "TempAAS",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "TemperatureAvg",
+        "api": "DotAAS-V3"
+    },
+    {
+        "uniqueId": "HumAAS",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "HumidityAvg",
+        "api": "DotAAS-V3"
+    },
+    {
+        "uniqueId": "RssiAAS",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "WifiRSSI",
+        "api": "DotAAS-V3"
+    },
+    {
+        "uniqueId": "UptimeAAS",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "Uptime",
+        "api": "DotAAS-V3"
+    },
+    {
+        "uniqueId": "FreeHeapAAS",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "FreeHeap",
+        "api": "DotAAS-V3"
+    },
+    {
+        "uniqueId": "AasSourceLED1",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "LedRed1"
+    },
+    {
+        "uniqueId": "AasSourceLED2",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "LedRed2"
+    },
+    {
+        "uniqueId": "AasSourceLED3",
+        "submodelEndpoint": "http://aas-env:8081/submodels/aHR0cHM6Ly91ZmYuYnIvaWRzL3NtL09wZXJhdGlvbmFsRGF0YQ==",
+        "idShortPath": "LedRed3"
+    }
+]

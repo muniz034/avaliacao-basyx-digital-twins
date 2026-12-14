@@ -1,0 +1,36 @@
+# Segredos (nao versionar)
+**/secrets.h
+.env
+DockerImage/env/.env
+
+# IDE
+**/.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Build Java / Maven
+**/target/
+
+# Dados de runtime do InfluxDB (regenerados pelos conteineres)
+DockerImage/env/influxdb/data/*
+!DockerImage/env/influxdb/data/.gitkeep
+DockerImage/env/influxdb/config/*
+!DockerImage/env/influxdb/config/.gitkeep
+DockerImage/env/config/
+
+# Dados de runtime do Mosquitto
+DockerImage/env/mosquitto/data/*
+!DockerImage/env/mosquitto/data/.gitkeep
+DockerImage/env/mosquitto/log/*
+!DockerImage/env/mosquitto/log/.gitkeep
+
+# Bancos e logs gerados
+*.bolt
+*.sqlite
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
